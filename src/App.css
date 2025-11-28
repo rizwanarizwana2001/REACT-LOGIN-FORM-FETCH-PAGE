@@ -1,38 +1,131 @@
-.App {
-  text-align: center;
+.app-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background:#4e75f7; 
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.card{
+    margin-top: 10%;
+    text-align: center;
+}
+.card h1{
+    
+    font-size: 46px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: linear-gradient(to right,#892bc7,#1e6dc7);
+    color: transparent;
+}
+.card button{
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 200px;
+    height: 40px;
+    color:rgb(5, 58, 25);
+}
+.card button:hover{
+    color: rgb(33, 180, 57);
+  filter: drop-shadow(0 0 12px rgb(55, 83, 23));
+    
+}
+.card2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10%;
+
+}
+.card2 h1{
+      font-size: 46px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: linear-gradient(to right,#892bc7,#1e6dc7);
+    color: transparent;
+
+}
+.card2 button{
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 200px;
+    height: 40px;
+    color:rgb(5, 58, 25);
+    
+}
+.card2 button:hover{
+     color: rgb(33, 180, 57);
+ 
+  filter: drop-shadow(0 0 12px rgb(55, 83, 23));
+}
+.card1 button {
+    width: 40%;
+    height: 30px;
+    margin-left: 34%;
+    text-align: center;
+    border: 1px solid #aaf159;
+    border-radius: 8px;
+    outline: none;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card1 button:hover {
+  color: rgb(33, 180, 57);
+ 
+  filter: drop-shadow(0 0 12px rgb(55, 83, 23));
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+.two-column{
+    display:flex;
+    gap:80px;
+    justify-content: space-between;
+    align-items: flex-start;
+    width:100%;
+}
+.left-section,.right-section{
+    width:48%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.left-section label,
+.right-section label{
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
 }
-
-.App-link {
-  color: #61dafb;
+.left-section input,.right-section input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.error{
+    color:red;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.input-box{
+    position: relative;
+    margin-bottom: 15px;
+}
+.input-box .input-icon{
+    position: absolute;
+    top:50%;
+    left:10px;
+    transform: translatey(-50%);
+    font-size: 18px;
+    color:rgb(181, 223, 83);
+}
+.input-box input{
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
 }
